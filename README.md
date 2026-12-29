@@ -24,10 +24,10 @@
 - 产品页与下载：[ifmay.com/voxlog](https://ifmay.com/voxlog/)
 - 标准版：月卡 ¥19，首发新年卡 ¥128（原价 ¥168）
 - Pro 版：首发新年卡 ¥198（原价 ¥268）
-- 购买：[爱发电](https://afdian.com/a/ifmay)付款自动发激活码，App「设置 → 会员」输入即开通；也可加微信 xoffes 付款开通
+- 购买：[爱发电](https://afdian.com/a/ifmay)付款自动发激活码，App「设置 → 会员」输入即开通
 
 激活码售出不退，请先用免费版试用，合适再买。
 
 ## 说明
 
-本仓库只放产品说明与截图，不公开源码。问题反馈：微信 xoffes，或到[产品页](https://ifmay.com/voxlog/)留言。
+本仓库只放产品说明与截图，不公开源码。问题反馈：到[产品页](https://ifmay.com/voxlog/)留言，或在本仓库提 Issue。
